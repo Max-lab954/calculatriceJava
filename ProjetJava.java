@@ -29,7 +29,7 @@ System.out.println("    ");
         // Calculatrice 
         
         //Addition
-        System.out.println("Choisi l'operation a faire : +  -  *  / ");
+        System.out.println("Choisi l'operation a faire : +  -  *  / %");
         String ope= sc.nextLine(); 
         
         int res =0; // Initialement le résultat vaut 0
@@ -47,7 +47,14 @@ System.out.println("    ");
                 calculValide = false; // Donc le calcul ne peut pas être fait
             } else {
                 res =nb1/nb2;
-            }
+            }} else if (ope.equals("%")) {
+    if (nb2 == 0) { // Un nombre n'est toujours pas divisible par 0
+        System.out.println("Le modulo par zéro n'est pas possible");
+        calculValide = false;
+    } else {
+        res = nb1 % nb2;
+    }
+
         }else {
               System.out.println("Cette operation n'est pas possible"); // Si le joueur demande une opération qui n'est pas dans la liste
               calculValide = false;
