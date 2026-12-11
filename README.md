@@ -13,7 +13,7 @@ Apprendre les bonnes habitudes, c'est à dire, commits réguliers, messages clai
 
 ## Fonctionnalités réalisées
 Saisie de deux nombres au clavier (Scanner)
-Choix d'un opérateur, l'addition+, la soustraction-, la multiplication*, la division/
+Choix d'un opérateur, l'addition+, la soustraction-, la multiplication*, la division/, modulo %
 Afficher le résultat, 
 Gérer la division par 0 (afficher un messager d'erreur)
 Menu en boucle, pouvoir recommencer sans relancer le programme
