@@ -9,7 +9,7 @@ System.out.println("    ");
         Scanner sc = new Scanner(System.in);
         String recommencer = "oui";
         
-        while (recommencer.equals("oui")) {; // Boucle infinie tant que le joueur souhaite faire des calculs 
+        while (recommencer.equals("oui")) { // Boucle infinie tant que le joueur souhaite faire des calculs 
         
         // Premier nombre 
         System.out.println("Entre le premier nombre :"); // Scanner pour connaitre le premier nombre choisi
